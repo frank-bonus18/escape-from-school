@@ -1,0 +1,19 @@
+Escape From School（Poki 版）简体中文汉化离线包
+================================================
+汉化：菜单 / 选关卡片 / 商店 / 章节 / 设置 / 提示弹窗 / 任务文案 等 UI 文本已译成简体中文，
+      由 i18n.js 在运行时替换，字体用 CanvasFont 动态生成（不需要额外字体文件）。
+      想改词条：直接编辑 i18n.js 顶部的 DICT 对象（英文原文 → 中文），保存刷新即可。
+
+运行方式（必须用本地 HTTP 服务，别双击 index.html，file:// 下 wasm/worker 会被浏览器拦）：
+  Windows:  解压后在文件夹里执行   python -m http.server 8091
+  Mac/Linux: cd 到解压目录，python3 -m http.server 8091
+  浏览器打开 http://127.0.0.1:8091/
+
+手机不想折腾：把这个文件夹丢到任意静态托管（GitHub Pages / PHP 空间 / 中转站），用链接打开即可，触屏已支持。
+
+说明：
+- 引擎 PlayCanvas 2.24，3D 教室逃脱，4 个关卡（SCHOOL / BREAK OUT 可玩，DENTIST / GRANDMA 官方标 Soon）。
+- 联机没改，仍连原厂 wss://escapefromschool1.emolingo.games，连不上就是单机。
+- poki-sdk.js 已本地化，Poki 的广告/排行榜接口在非 Poki 域名下不生效，不影响玩。
+- 玩家昵称、键盘按键提示（ESC/M/R）、贴图里的英文（海报等）保持原样。
+- 版权归 emolingo games / Poki，自己玩可以，别商用或二次发布。

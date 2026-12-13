@@ -1,0 +1,19 @@
+/.builda-online/
+
+# 构建/发布产物
+dist.zip
+*.zip
+
+# Builda 工具链与本地密钥
+.builda-agent/
+.agents/
+rooms/
+tests/
+server/
+node_modules/
+builda.online.json
+builda.room.local.json
+config.json.bak
+
+# 本地调试残留
+*.log

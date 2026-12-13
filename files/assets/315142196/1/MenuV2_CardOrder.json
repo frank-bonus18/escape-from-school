@@ -1,0 +1,16 @@
+{
+  "cards": [
+    "Classic",
+    "BreakOut",
+    "Dentist",
+    "Grandma"
+  ],
+  "effects": {
+    "BreakOut": {
+      "badge": "NEW",
+      "badgeColor": "green",
+      "fire": true,
+      "yoyo": true
+    }
+  }
+}

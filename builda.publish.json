@@ -1,0 +1,32 @@
+{
+  "title": "逃离学校",
+  "tagline": "和好友一起从校长、牙医和奶奶手里逃出去！",
+  "desc": "3D 越狱追逐：学校、破墙、牙医、奶奶四个场景，支持多人同房间联机一起逃。手机触屏/键盘都能玩。",
+  "category": "action",
+  "engine": "h5",
+  "tags": [
+    "h5"
+  ],
+  "orientation": "landscape",
+  "minChromeMajor": 85,
+  "minIOSMajor": 15,
+  "languages": [
+    "zh"
+  ],
+  "coverKind": "palette",
+  "coverPalette": "ember",
+  "buildPrefix": "builds/52aa2bda1b27be045401653537e647dc",
+  "buildEntry": "index.html",
+  "buildSize": 219157247,
+  "bundleUrl": "https://builda-godot-play.poni.fun/cysj2/release/bundles/52aa2bda1b27be045401653537e647dc.zip",
+  "bundleMd5": "eefd00d0ea79276e6e7972d357591453",
+  "bundleVersion": "52aa2bda1b27be045401653537e647dc",
+  "bundleEntry": "index.html",
+  "bundleSize": 100396063,
+  "assetsVersion": "",
+  "assetsBaseUrl": "",
+  "assetsManifestUrl": "",
+  "sdkVersion": "0.38.1",
+  "onlineCompatibilityRevision": 1,
+  "onlineMode": "online"
+}

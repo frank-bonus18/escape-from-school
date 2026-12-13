@@ -1,0 +1,45 @@
+{
+  "_doc": "2026-11-27 DENGE B (docs/45): duvar canlari 2,7,13,20,28,38,50,64,80,100. 2026-11-26: oda 3-9 boyu = 16 + onceki duvar kalinligi, bahce 55 (model bütünüyle oda, duvar iki odanin arasinda, docs/40). BreakOut oda zinciri — TEK veri tablosu (docs/30-MEKANLAR.md). M4RoomChain okur. Duvar derinliği ve oda uzunluğu sahne geometrisini belirler: değiştirirsen tools/mekan-yerlesim.js ile sahneyi yeniden diz. Can/değer/ışık çalışma anında uygulanır. Eğri: tools/sim-oda-suresi.js.",
+  "version": 1,
+  "voxelSize": 0.5,
+  "wallWidth": 24,
+  "wallHeight": 9,
+  "active": { "behind": 2, "ahead": 1, "lightsBehind": 1, "lightsAhead": 1 },
+  "kinds": [
+    { "id": 0, "key": "beton",      "valuableTint": [1.0, 0.62, 0.25] },
+    { "id": 1, "key": "tugla",      "valuableTint": [1.0, 0.62, 0.25] },
+    { "id": 2, "key": "fayans",     "valuableTint": [0.30, 0.55, 1.0] },
+    { "id": 3, "key": "siva",       "valuableTint": [0.35, 1.0, 0.45] },
+    { "id": 4, "key": "koyuTugla",  "valuableTint": [1.0, 0.30, 0.20] },
+    { "id": 5, "key": "ahsapBant",  "valuableTint": [0.40, 0.45, 1.0] },
+    { "id": 6, "key": "metalPanel", "valuableTint": [1.0, 0.18, 0.18] },
+    { "id": 7, "key": "ahsapPanel", "valuableTint": [1.0, 0.85, 0.20] },
+    { "id": 8, "key": "curukTugla", "valuableTint": [0.55, 1.0, 0.25] },
+    { "id": 9, "key": "kasaCeligi", "valuableTint": [0.85, 0.92, 1.0] }
+  ],
+  "rooms": [
+    { "i": 0,  "key": "room.cell1",     "name": "Hücre 1",       "length": 16, "lights": [[1, 0.93, 0.8, 2.6], [1, 0.93, 0.8, 2.6]] },
+    { "i": 1,  "key": "room.cell2",     "name": "Hücre 2",       "length": 16, "lights": [[1, 0.93, 0.8, 2.6], [1, 0.93, 0.8, 2.6]] },
+    { "i": 2,  "key": "room.laundry",   "name": "Çamaşırhane",   "length": 16, "lights": [[0.85, 0.93, 1, 1.6], [0.85, 0.93, 1, 1.6]] },
+    { "i": 3,  "key": "room.infirmary", "name": "Revir",         "length": 19.5, "lights": [[0.92, 1, 0.94, 1.5], [0.92, 1, 0.94, 1.5]] },
+    { "i": 4,  "key": "room.boiler",    "name": "Kazan Dairesi", "length": 20, "lights": [[1, 0.52, 0.22, 2.6], [1, 0.6, 0.3, 1.8]] },
+    { "i": 5,  "key": "room.guard",     "name": "Gardiyan Odası","length": 20.5, "lights": [[1, 0.86, 0.62, 2.2], [1, 0.86, 0.62, 2.2]] },
+    { "i": 6,  "key": "room.security",  "name": "Güvenlik Odası","length": 21, "lights": [[1, 0.22, 0.18, 2.4], [0.7, 0.8, 1, 1.4]] },
+    { "i": 7,  "key": "room.warden",    "name": "Müdür Odası",   "length": 21.5, "lights": [[1, 0.82, 0.55, 2.3], [1, 0.82, 0.55, 2.3]] },
+    { "i": 8,  "key": "room.sewer",     "name": "Kanalizasyon",  "length": 22, "lights": [[0.5, 0.9, 0.55, 0.5], [0.5, 0.9, 0.55, 0.35]] },
+    { "i": 9,  "key": "room.outerWall", "name": "Dış Duvar",     "length": 22.5, "outdoor": true, "lights": [[0.45, 0.55, 0.95, 1.4], [0.9, 0.95, 1, 1.6]] },
+    { "i": 10, "key": "room.freedom",   "name": "Özgürlük",      "length": 55, "halfWidth": 24, "outdoor": true, "final": true, "lights": [[1, 0.75, 0.5, 3.0], [1, 0.85, 0.6, 2.4]] }
+  ],
+  "walls": [
+    { "i": 0, "depth": 4,  "hp": 2,  "innerMul": 2, "outerKind": 0, "innerKind": 1, "value": 1,    "valuableChance": 0.02, "valuableMul": 5 },
+    { "i": 1, "depth": 6,  "hp": 7,  "innerMul": 2, "outerKind": 0, "innerKind": 1, "value": 1,    "valuableChance": 0.02, "valuableMul": 5 },
+    { "i": 2, "depth": 7,  "hp": 13, "innerMul": 2, "outerKind": 2, "innerKind": 1, "value": 1.25, "valuableChance": 0.03, "valuableMul": 5 },
+    { "i": 3, "depth": 8,  "hp": 20, "innerMul": 2, "outerKind": 3, "innerKind": 1, "value": 1.5,  "valuableChance": 0.03, "valuableMul": 6 },
+    { "i": 4, "depth": 9,  "hp": 28, "innerMul": 2, "outerKind": 4, "innerKind": 1, "value": 1.75, "valuableChance": 0.04, "valuableMul": 6 },
+    { "i": 5, "depth": 10, "hp": 38, "innerMul": 2, "outerKind": 5, "innerKind": 0, "value": 2,    "valuableChance": 0.04, "valuableMul": 7 },
+    { "i": 6, "depth": 11, "hp": 50, "innerMul": 2, "outerKind": 6, "innerKind": 0, "value": 2.5,  "valuableChance": 0.05, "valuableMul": 7 },
+    { "i": 7, "depth": 12, "hp": 64, "innerMul": 2, "outerKind": 7, "innerKind": 1, "value": 3,    "valuableChance": 0.05, "valuableMul": 8 },
+    { "i": 8, "depth": 13, "hp": 80, "innerMul": 2, "outerKind": 8, "innerKind": 4, "value": 3.5,  "valuableChance": 0.06, "valuableMul": 8 },
+    { "i": 9, "depth": 14, "hp": 100, "innerMul": 2, "outerKind": 9, "innerKind": 6, "value": 4,    "valuableChance": 0.06, "valuableMul": 10 }
+  ]
+}
